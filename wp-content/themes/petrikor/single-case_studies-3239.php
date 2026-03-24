@@ -76,7 +76,7 @@ if (have_posts()) :
       <?php if ($display_header_image == 'true') : ?>
         <header class="page-top-section has-clouds desktop-banner">
           <section class="header-img edited-header-img" style="<?= esc_attr($style); ?>" data-aos="fade-down">
-            <div class="container">
+            <div class="container h-md-100">
               <div class="page-title edited-width" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="200"
                 data-aos-easing="ease-in-sine">
                 <?= wp_kses_post($title); ?>
@@ -125,7 +125,7 @@ if (have_posts()) :
             </div>
           </section>
           <div class="container mobile-buttons">
-            <p class="desc-desc text-center">A case study on achieving breakthrough online sales growth through strategic integrated SEM/PPC & SEO optimization..</p>
+            <p class="text-center desc-desc">A case study on achieving breakthrough online sales growth through strategic integrated SEM/PPC & SEO optimization..</p>
             <div class="flex-riv-row-ch2 justify-content-center edited-buttons ">
               <a href="/case-studies/">View All Case Studies</a>
               <a href="#contact-">Contact Us</a>
@@ -251,19 +251,168 @@ if (have_posts()) :
             aspect-ratio: 0.41;
             height: calc(100% + 30px);
           }
+
+
+
+          /*NEW*/
+          .bg-custom-orange .container::after {
+            content: '';
+            display: block;
+            background: #a91800b3;
+            position: relative;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            inset: 0;
+          }
+
+          .bg-custom-orange.divider-1-bottom:after {
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-5-5.svg') no-repeat center top;
+            aspect-ratio: 13.8;
+          }
+
+          .z-index-1 {
+            z-index: 1;
+            position: relative;
+          }
+
+          .divider-1-bottom:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: auto;
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-3.svg') no-repeat center top;
+            aspect-ratio: 23.8;
+            background-size: 100% !important;
+            transform: translateY(100%);
+          }
+
+          .line-top:before,
+          .line-bottom:after {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 100%;
+            aspect-ratio: 84 / 1;
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Vector-1.svg') no-repeat center bottom;
+            background-size: cover;
+            z-index: 1;
+            transform: translateY(-50%);
+            top: 0;
+          }
+
+          .line-bottom:after {
+            z-index: 2;
+            transform: translateY(50%);
+            bottom: 0;
+            top: unset;
+          }
+
+          .phase2-section {
+            background-position: right bottom;
+            background-size: 30%;
+          }
+
+          .bg-custom-yellow {
+            background: #e8c5834d;
+            position: relative;
+          }
+
+          .bg-custom-blue {
+            background: #00677eb3;
+            position: relative;
+            height: fit-content !important;
+            overflow: unset !important;
+          }
+
+          .bg-custom-blue1 {
+            background-color: #004758e6;
+            position: relative;
+          }
+
+          .bg-custom-blue1.divider-1-bottom:after {
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-5-4.svg') no-repeat center top;
+            aspect-ratio: 13.8;
+          }
+
+          .bg-custom-blue.divider-1-bottom:after {
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-3-2.svg') no-repeat center top;
+            aspect-ratio: 11.5;
+          }
+
+          .youtube-approach,
+          .StrategicSection h5 {
+            text-transform: uppercase;
+          }
+
+          .nexaBold {
+            font-family: 'Nexa-Bold', sans-serif !important;
+          }
+
+          .base-card {
+            background-position: bottom;
+          }
+
+          .results-note {
+            max-width: 740px;
+            margin: auto;
+          }
+
+          .perfume-dubai .pf.edited-pf .challenge-card {
+            background-size: 100% 100%;
+            padding: 4rem 4rem;
+          }
+
+          .keyPerfSection .stats .stat-number {
+            font-size: 35px;
+          }
+
+          .paid-growth .settings-image-edited {
+            top: 0 !important;
+            transform: translateY(0%) !important;
+          }
+
+          @media (min-width:1200px) {
+
+            .header-img {
+              aspect-ratio: 2.37;
+              max-width: 100%;
+            }
+          }
+
+          @media (min-width: 768px) {
+            .h-md-100 {
+              height: 100%;
+            }
+          }
+
+          @media (max-width: 768px) {
+            .bookBox {
+              position: relative;
+            }
+
+            .clippedImg {
+              display: flex;
+              justify-content: start;
+              align-items: center;
+            }
+          }
         </style>
       <?php endif; ?>
       <section class="py-5 challenge-section position-relative">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/a-sophisticated-product-shot-advertiseme_G2iIjyEYTCqvp80ZGZDhbw_LgjBrB_vSuiaXqrlMXA0bg-1-1.png" class="lap-image desktop-banner" alt="">
         <div class="container py-5 padding-none">
-          <div class="row g-4 py-5 padding-none">
+          <div class="py-5 row g-4 padding-none">
 
             <div class="col-12 col-md-6 col-lg-6 ">
-              <h5 class="usc-sec-title mb-3" data-aos="fade-right">The Challenge: Breaking the AED 100,000 Barrier</h5>
-              <p class="results-note mb-4 " data-aos="fade-right">
+              <h5 class="mb-3 usc-sec-title" data-aos="fade-right">The Challenge: Breaking the AED <span class="nexaBold">100,000</span> Barrier</h5>
+              <p class="mb-4 results-note " data-aos="fade-right">
                 The client established an ambitious target: achieve AED 100,000 per month in online sales. We determined the advertising investment needed to reach this threshold, powered by existing SEO efforts.
               </p>
-              <p class="results-note mb-4 " data-aos="fade-right">
+              <p class="mb-4 results-note " data-aos="fade-right">
                 Implementation began in February 2024, focusing on increasing Google Ads budget, unlocking Meta's potential, and improving SEO tactics.
               </p>
 
@@ -279,107 +428,109 @@ if (have_posts()) :
       </section>
 
       <!-- Phase 1 Section -->
-      <section class=" py-5 red-back position-relative paid-growth">
+      <section class="pt-5 pb-3 position-relative paid-growth bg-custom-orange line-top divider-1-bottom">
         <div class="container mt-5">
-          <h5 class="usc-sec-title white-color  mb-3" data-aos="fade-right">Baseline Performance: Holiday Season 2023-2024</h5>
-          <div class="row g-4 py-3">
-            <!-- Card 1 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 194,715</h3>
-                <p class="youtube-approach my-0">Total Online Revenue</p>
-                <p class="mt-1">
-                  During the peak holiday shopping period
-                </p>
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
-                <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
+          <h5 class="mb-3 usc-sec-title white-color z-index-1" data-aos="fade-right">Baseline Performance: Holiday Season<br> <span class="nexaBold">2023-2024</span></h5>
+          <div class="z-index-1" data-aos="fade-right">
+            <div class="py-3 row g-4">
+              <!-- Card 1 -->
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="text-center challenge-card stats">
+                  <h3 class="stat-number">AED <span class="nexaBold">194,715</span></h3>
+                  <p class="my-0 youtube-approach">Total Online Revenue</p>
+                  <p class="mt-1">
+                    During the peak holiday shopping period
+                  </p>
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
+                  <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
                 " class="border-img borderr-left" alt="">
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="text-center challenge-card stats">
+                  <h3 class="stat-number">AED <span class="nexaBold"> 84,911</span></h3>
+                  <p class="my-0 youtube-approach">Total Ad Spend</p>
+                  <p class="mt-1">
+                    Investment across all digital advertising channels
+                  </p>
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
+                  <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
+                " class="border-img borderr-left" alt="">
+                </div>
+              </div>
+
+              <div class="col-12 col-md-12 col-lg-4">
+                <div class="text-center challenge-card stats">
+                  <h3 class="stat-number"> <span class="nexaBold">229%</span></h3>
+                  <p class="my-0 youtube-approach">MER</p>
+                  <p class="mt-1">
+                    Return on advertising spend before optimization
+                  </p>
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
+                  <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
+                " class="border-img borderr-left" alt="">
+                </div>
               </div>
             </div>
 
-            <!-- Card 2 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 84,911</h3>
-                <p class="youtube-approach my-0">Total Ad Spend</p>
-                <p class="mt-1">
-                  Investment across all digital advertising channels
-                </p>
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
-                <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
+            <div class="row g-4 justify-content-center">
+              <!-- Card 1 -->
+              <div class="col-lg-4 col-md-6">
+                <div class="text-center challenge-card stats">
+                  <h3 class="stat-number">AED <span class="nexaBold">47,865</span></h3>
+                  <p class="my-0 youtube-approach">Organic Revenue</p>
+                  <p class="mt-1">
+                    Solid sales, yet technical issues limited growth potential
+                  </p>
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
+                  <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
                 " class="border-img borderr-left" alt="">
+                </div>
               </div>
-            </div>
 
-            <div class="col-12 col-md-12 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">229%</h3>
-                <p class="youtube-approach my-0">MER</p>
-                <p class="mt-1">
-                  Return on advertising spend before optimization
-                </p>
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
-                <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
+              <!-- Card 2 -->
+              <div class="col-lg-4 col-md-6">
+                <div class="text-center challenge-card stats">
+                  <h3 class="stat-number"><span class="nexaBold">2.5</span> K</h3>
+                  <p class="my-0 youtube-approach">Ranked Keywords</p>
+                  <p class="mt-1">
+                    Good, yet highly expandable
+                  </p>
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
+                  <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
+                  <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
                 " class="border-img borderr-left" alt="">
+                </div>
               </div>
             </div>
+            <p class="mt-5 mb-2 text-center text-white results-note font-weight-normal">This baseline performance during the holiday season provided valuable insights into customer behavior and channel potential.</p>
+            <p class="text-center text-white results-note font-weight-normal">Organic traffic delivered solid sales, yet technical issues and limited content depth capped growth potential.</p>
           </div>
-
-          <div class="row g-4 justify-content-center">
-            <!-- Card 1 -->
-            <div class="col-lg-4 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 47,865</h3>
-                <p class="youtube-approach my-0">Organic Revenue</p>
-                <p class="mt-1">
-                  Solid sales, yet technical issues limited growth potential
-                </p>
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
-                <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
-                " class="border-img borderr-left" alt="">
-              </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="col-lg-4 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">2.5 K</h3>
-                <p class="youtube-approach my-0">Ranked Keywords</p>
-                <p class="mt-1">
-                  Good, yet highly expandable
-                </p>
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140.svg" class="border-img borderr-top" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg" class="border-img borderr-right" alt="">
-                <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-142.svg" class="border-img borderr-bottom" alt="">
-                <img src=" https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-141.svg
-                " class="border-img borderr-left" alt="">
-              </div>
-            </div>
-          </div>
-          <p class="text-white results-note text-center mb-2 mt-5">This baseline performance during the holiday season provided valuable insights into customer behavior and channel potential.</p>
-          <p class="text-white results-note text-center">Organic traffic delivered solid sales, yet technical issues and limited content depth capped growth potential.</p>
         </div>
       </section>
 
 
       <!-- Phase 2 Section -->
-      <section class="phase2-section py-5 paid-growth mobile-edits">
-        <div class="container">
-          <h5 class="usc-sec-title mb-3 edited-back">Baseline Metrics: Key Performance Indicators</h5>
+      <section class="py-5 my-5 phase2-section paid-growth mobile-edits">
+        <div class="container pt-5" data-aos="fade-up">
+          <h5 class="mb-3 usc-sec-title edited-back">Baseline Metrics: Key Performance Indicators</h5>
           <div class="d-flex justify-content-start mobile-direction">
             <div class="base-card stats ">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Vector-40.svg" class="image-border desktop-banner">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-105.svg" class="image-border mobile-banner">
               <div class="left-left-border"></div>
-              <h3 class="stat-number">AED 383.1</h3>
+              <h3 class="stat-number">AED <span class="nexaBold">383.1</span></h3>
               <p class="mt-1">
                 Average cost per acquisition through PPC campaigns
               </p>
@@ -388,7 +539,7 @@ if (have_posts()) :
               <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Vector-41.svg" class="image-border desktop-banner">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-106.svg" class="image-border mobile-banner">
               <div class="left-left-border"></div>
-              <h3 class="stat-number">AED 224.63</h3>
+              <h3 class="stat-number">AED <span class="nexaBold">224.63</span></h3>
               <p class="mt-1">
                 Overall cost per acquisition across all channels
               </p>
@@ -397,7 +548,7 @@ if (have_posts()) :
               <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-140-1.svg" class="image-border desktop-banner">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-107.svg" class="image-border mobile-banner">
               <div class="left-left-border"></div>
-              <h3 class="stat-number">0.33%</h3>
+              <h3 class="stat-number"><span class="nexaBold">0.33%</span></h3>
               <p class="mt-1">
                 Overall conversion rate for the website
               </p>
@@ -406,33 +557,33 @@ if (have_posts()) :
         </div>
       </section>
 
-      <section class="phase-section py-5 position-relative paid-growth pf">
+      <section class="py-5 position-relative paid-growth pf bg-custom-yellow line-top divider-1-bottom StrategicSection">
         <div class="container mt-5 margin-none">
-          <h5 class="usc-sec-title " data-aos="fade-right">KStrategic Approach: Two-Pronged Strategy</h5>
-          <div class="row align-items-center py-3">
-            <div class="col-12 col-md-6 col-lg-4">
+          <h5 class="usc-sec-title " data-aos="fade-right">Strategic Approach: Two-Pronged Strategy</h5>
+          <div class="py-3 row align-items-center">
+            <div class="col-12 col-md-6 col-lg-4" data-aos="fade-right">
               <div class="big-div stats">
                 <div class="d-flex align-items-start justify-content-start ">
-                  <div class="number-text mr-3 edited-number">1</div>
+                  <div class="mr-3 number-text edited-number">1</div>
                   <div class="">
-                    <h5 class="challenge-title  mb-2">Budget Reallocation</h5>
+                    <h5 class="mb-2 challenge-title">Budget Reallocation</h5>
                     <p class="result-result">
                       Increased Google Ads investment to capitalize on existing performance
                     </p>
                   </div>
                 </div>
                 <div class="d-flex align-items-start justify-content-start ">
-                  <div class="number-text mr-3 ">2</div>
+                  <div class="mr-3 number-text ">2</div>
                   <div class="">
-                    <h5 class="challenge-title  mb-2">Meta Expansion </h5>
+                    <h5 class="mb-2 challenge-title">Meta Expansion </h5>
                     <p class="result-result">
                       Expanded Meta budget, aiming for better use of channel capabilities </p>
                   </div>
                 </div>
                 <div class="d-flex align-items-start justify-content-start ">
-                  <div class="number-text mr-3 ">3</div>
+                  <div class="mr-3 number-text ">3</div>
                   <div class="">
-                    <h5 class="challenge-title  mb-2">Creative Optimization</h5>
+                    <h5 class="mb-2 challenge-title">Creative Optimization</h5>
                     <p class="result-result">
                       Enhanced assets to improve performance across channels </p>
                   </div>
@@ -444,20 +595,20 @@ if (have_posts()) :
 
             </div>
           </div>
-          <p class=" results-note text-center mb-2 ">This reallocation was implemented in February 2024, with continuous </p>
-          <p class=" results-note text-center">monitoring and adjustments based on performance data.</p>
+          <p class="mb-2 text-center results-note" data-aos="fade-up">This reallocation was implemented in February 2024, with continuous </p>
+          <p class="text-center results-note" data-aos="fade-up">monitoring and adjustments based on performance data.</p>
         </div>
       </section>
 
-      <section class="pb-5 pf challenge-section position-relative paid-growth">
+      <section class="py-md-5 pf challenge-section position-relative paid-growth">
         <div class="container mt-5">
-          <h5 class="usc-sec-title mb-3" data-aos="fade-right">Key SEO Actions (Feb – May 2024)</h5>
+          <h5 class="mb-3 usc-sec-title" data-aos="fade-right">Key SEO Actions (Feb – May 2024)</h5>
 
-          <div class="row g-4 mb-5">
+          <div class="mb-5 row g-4" data-aos="fade-right">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
-                <h5 class="challenge-title">1. Technical Fixes</h5>
+                <h4 class="challenge-title">1. Technical Fixes</h4>
                 <p>
                   Fixed Google Search Console errors, enhanced site speed, and implemented schema markup
                 </p>
@@ -471,7 +622,7 @@ if (have_posts()) :
             <!-- Card 2 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
-                <h5 class="challenge-title">2. Content Enhancement</h5>
+                <h4 class="challenge-title">2. Content Enhancement</h4>
                 <p>
                   Published SEO-optimized blogs, new landing pages, and seasonal banners (Ramadan, Mother's Day) </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -482,11 +633,11 @@ if (have_posts()) :
             </div>
           </div>
 
-          <div class="row g-4">
+          <div class="row g-4" data-aos="fade-right">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
-                <h5 class="challenge-title">3. Local Presence</h5>
+                <h4 class="challenge-title">3. Local Presence</h4>
                 <p>
                   Strengthened Google My Business presence & local links </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -499,7 +650,7 @@ if (have_posts()) :
             <!-- Card 2 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card postion-relative">
-                <h5 class="challenge-title">4. UX Improvements</h5>
+                <h4 class="challenge-title">4. UX Improvements</h4>
                 <p>
                   Improved navigation, faster mobile experience, and easier product discovery. </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -509,21 +660,21 @@ if (have_posts()) :
               </div>
             </div>
           </div>
-          <p class=" results-note text-center mb-2 mt-5">These foundational moves rebuilt SEO momentum and improved UX</p>
-          <p class=" results-note text-center"> helping recover from the 3-month pause that had caused ranking and visibility drops.</p>
+          <p class="mt-5 mb-2 text-center results-note" data-aos="fade-up">These foundational moves rebuilt SEO momentum and improved UX</p>
+          <p class="text-center results-note" data-aos="fade-up"> helping recover from the 3-month pause that had caused ranking and visibility drops.</p>
         </div>
       </section>
 
       <!-- Phase 3 Section -->
-      <section class=" py-5 blue-back position-relative paid-growth">
+      <section class="py-5 position-relative paid-growth bg-custom-blue1 line-top divider-1-bottom">
         <div class="container mt-5">
-          <h5 class="usc-sec-title white-color  mb-3" data-aos="fade-right">Results: Holiday Season 2024-2025</h5>
-          <div class="row g-4 py-3">
+          <h5 class="mb-3 usc-sec-title white-color" data-aos="fade-right">Results: Holiday Season <span class="nexaBold">2024-2025</span></h5>
+          <div class="py-3 row g-4" data-aos="fade-right">
             <!-- Card 1 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 522,104</h3>
-                <p class="youtube-approach my-0">Total Revenue</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number">AED <span class="nexaBold">522,104</span> </h3>
+                <p class="my-0 youtube-approach">Total Revenue</p>
                 <p class="mt-1">
                   +168% year-over-year increase </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-160.svg" class="border-img borderr-top" alt="">
@@ -536,9 +687,9 @@ if (have_posts()) :
 
             <!-- Card 2 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 180,524</h3>
-                <p class="youtube-approach my-0">Total Ad Spend</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number">AED <span class="nexaBold">180,524</span></h3>
+                <p class="my-0 youtube-approach">Total Ad Spend</p>
                 <p class="mt-1">
                   +112.6% year-over-year increase </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-160.svg" class="border-img borderr-top" alt="">
@@ -550,9 +701,9 @@ if (have_posts()) :
             </div>
 
             <div class="col-12 col-md-12 col-lg-4">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">289%</h3>
-                <p class="youtube-approach my-0">MER</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number"><span class="nexaBold">289%</span></h3>
+                <p class="my-0 youtube-approach">MER</p>
                 <p class="mt-1">
                   +26.12% improvement in efficiency </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-160.svg" class="border-img borderr-top" alt="">
@@ -564,12 +715,12 @@ if (have_posts()) :
             </div>
           </div>
 
-          <div class="row g-4 justify-content-center">
+          <div class="row g-4 justify-content-center" data-aos="fade-right">
             <!-- Card 1 -->
             <div class="col-lg-4 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 56,170</h3>
-                <p class="youtube-approach my-0">Organic Revenue</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number">AED <span class="nexaBold">56,170</span></h3>
+                <p class="my-0 youtube-approach">Organic Revenue</p>
                 <p class="mt-1">
                   +17.4% year-over-year increase </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-160.svg" class="border-img borderr-top" alt="">
@@ -582,9 +733,9 @@ if (have_posts()) :
 
             <!-- Card 2 -->
             <div class="col-lg-4 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">3.0 K</h3>
-                <p class="youtube-approach my-0">Ranked Keywords</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number"><span class="nexaBold">3.0</span> K</h3>
+                <p class="my-0 youtube-approach">Ranked Keywords</p>
                 <p class="mt-1">
                   +20% year-over-year increase </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-160.svg" class="border-img borderr-top" alt="">
@@ -599,89 +750,95 @@ if (have_posts()) :
         </div>
       </section>
 
-      <section class=" py-5  position-relative pf edited-pf">
+      <section class="py-5 my-md-5 position-relative pf edited-pf keyPerfSection">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-3.svg" class="cloud-1">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-4.svg" class="cloud-2">
         <div class="container mt-5">
-          <h5 class="usc-sec-title  mb-3" data-aos="fade-right">Results: Holiday Season 2024-2025</h5>
-          <p class="key-title  mb-2">PPC Campaign Performance</p>
-          <div class="row g-4 py-3 justify-content-center">
-            <!-- Card 1 -->
-            <div class="col-lg-6 col-md-6 ">
-              <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-117.png);">
-                <h3 class="stat-number">661 Sales</h3>
+          <h5 class="mb-3 usc-sec-title" data-aos="fade-right">Key Performance Indicators: Dramatic Improvements</h5>
 
-                <p class="mt-1">
-                  +206% increase from previous period </p>
+          <div class="py-3" data-aos="fade-right">
+            <h5 class="mb-2 key-title">PPC Campaign Performance</h5>
+            <div class=" row g-4 justify-content-center">
+              <!-- Card 1 -->
+              <div class="col-lg-6 col-md-6 ">
+                <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-117.png);">
+                  <h3 class="stat-number"><span class="nexaBold">661</span> Sales</h3>
 
+                  <p class="mt-1 font-weight-normal">
+                    +206% increase from previous period </p>
+
+                </div>
               </div>
-            </div>
 
-            <!-- Card 2 -->
-            <div class="col-lg-6 col-md-6 ">
-              <div class="challenge-card stats text-start">
-                <h3 class="stat-number">AED 273 CPA</h3>
+              <!-- Card 2 -->
+              <div class="col-lg-6 col-md-6 ">
+                <div class="challenge-card stats text-start">
+                  <h3 class="stat-number">AED <span class="nexaBold">273</span> CPA</h3>
 
-                <p class="mt-1">
-                  28.7% reduction in acquisition cost</p>
+                  <p class="mt-1 font-weight-normal">
+                    28.7% reduction in acquisition cost</p>
 
+                </div>
               </div>
-            </div>
 
 
-          </div>
-          <p class="key-title  mb-2">PPC Campaign Performance</p>
-          <div class="row g-4 justify-content-between">
-
-            <!-- Card 1 -->
-            <div class="col-lg-6 col-md-6 ">
-              <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-119.png);">
-                <h3 class="stat-number">852 Sales</h3>
-
-                <p class="mt-1">
-                  +125% increase in total transactions </p>
-
-              </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="col-lg-6 col-md-6 ">
-              <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-117.png);">
-                <h3 class="stat-number">0.51% Conversion Rate</h3>
-
-                <p class="mt-1">
-                  +35.29% improvement in conversion efficiency </p>
-
-              </div>
             </div>
           </div>
-          <div class="row g-4 justify-content-center">
-            <!-- Card 1 -->
-            <div class="col-lg-6 col-md-6  mt-4">
-              <div class="challenge-card stats text-start">
-                <h3 class="stat-number">732 New Customers</h3>
 
-                <p class="mt-1">
-                  +121% growth in new customer acquisition </p>
+          <div class="pt-5" data-aos="fade-right">
+            <h5 class="mb-2 key-title">PPC Campaign Performance</h5>
+            <div class="row g-4 justify-content-between">
 
+              <!-- Card 1 -->
+              <div class="col-lg-6 col-md-6 ">
+                <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-119.png);">
+                  <h3 class="stat-number"><span class="nexaBold">852</span> Sales</h3>
+
+                  <p class="mt-1 font-weight-normal">
+                    +125% increase in total transactions </p>
+
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="col-lg-6 col-md-6 ">
+                <div class="challenge-card stats text-start" style="background-image: url(https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-117.png);">
+                  <h3 class="stat-number"><span class="nexaBold">0.51%</span> Conversion Rate</h3>
+
+                  <p class="mt-1 font-weight-normal">
+                    +35.29% improvement in conversion efficiency </p>
+
+                </div>
               </div>
             </div>
+            <div class="row g-4 justify-content-center">
+              <!-- Card 1 -->
+              <div class="mt-4 col-lg-6 col-md-6">
+                <div class="challenge-card stats text-start">
+                  <h3 class="stat-number"><span class="nexaBold">732</span> New Customers</h3>
+
+                  <p class="mt-1 font-weight-normal">
+                    +121% growth in new customer acquisition </p>
+
+                </div>
+              </div>
 
 
+            </div>
           </div>
-          <p class=" results-note text-center mb-2 mt-5">Revenue growth outpaced advertising spend increase, indicating improved efficiency in marketing dollar deployment.</p>
+          <p class="mt-5 mb-2 text-center results-note mw-700">Revenue growth outpaced advertising spend increase, indicating improved efficiency in marketing dollar deployment.</p>
         </div>
       </section>
 
 
-      <section class="phase-section py-5 position-relative paid-growth pf">
-        <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/a-vintage-style-conceptual-illustration-_lB1wd7u2QNOM_gCacIPkqA_Rb4kIXfLT7WplACHezk7Lw-1-1.png" class="settings-image-edited">
-        <div class="container mt-5 margin-none">
+      <section class="py-5 position-relative paid-growth pf bg-custom-yellow line-top divider-1-bottom ">
+        <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/a-vintage-style-conceptual-illustration-_lB1wd7u2QNOM_gCacIPkqA_Rb4kIXfLT7WplACHezk7Lw-1-1.png" class="d-none d-md-block settings-image-edited">
+        <div class="container p-5 mt-5 margin-none">
 
-          <div class="row edited-row-row ">
+          <div class="row ">
             <div class="col-12 col-md-6">
-              <h5 class="usc-sec-title mb-5 " data-aos="fade-right">Challenge #2: Scaling With Efficiency</h5>
-              <p class="result-result mb-3">
+              <h5 class="mb-5 usc-sec-title " data-aos="fade-right">Challenge #2: Scaling With Efficiency</h5>
+              <p class="mb-3 result-result">
                 After exceeding our initial AED 100,000 monthly target, we identified an opportunity to scale operations further while maintaining or improving efficiency metrics.
               </p>
               <p class="result-result">
@@ -691,23 +848,23 @@ if (have_posts()) :
 
           </div>
 
-          <div class="row ab-row">
+          <div class="pt-3 mt-5 row">
             <div class="col-4">
-              <div class="d-flex justify-start align-items-start flex-column">
+              <div class="justify-start d-flex align-items-start flex-column">
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-163.svg" class="desktop-banner" />
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-174.svg" class="mobile-banner" />
                 <p class="mt-4 result-result">Meta Budget Increase</p>
               </div>
             </div>
             <div class="col-4">
-              <div class="d-flex justify-start align-items-start flex-column">
+              <div class="justify-start d-flex align-items-start flex-column">
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-164.svg" class="desktop-banner" />
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-175.svg" class="mobile-banner" />
                 <p class="mt-4 result-result">Controlled Targeting Funnel</p>
               </div>
             </div>
             <div class="col-4">
-              <div class="d-flex justify-start align-items-start flex-column">
+              <div class="justify-start d-flex align-items-start flex-column">
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-165.svg" class="desktop-banner" />
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-176.svg" class="mobile-banner" />
                 <p class="mt-4 result-result">Full Customer Journey</p>
@@ -722,17 +879,17 @@ if (have_posts()) :
       </section>
 
 
-      <section class=" py-5  position-relative edited-challenge-card paid-growth">
+      <section class="py-5 position-relative edited-challenge-card paid-growth">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-3.svg" class="cloud-1">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-5.svg" class="cloud-2">
         <div class="container mt-5">
-          <h5 class="usc-sec-title   mb-3" data-aos="fade-right">Results: Spring 2025 Performance</h5>
-          <div class="row ggap-4 py-3 justify-content-center">
+          <h5 class="mb-3 usc-sec-title" data-aos="fade-right">Results: Spring 2025 Performance</h5>
+          <div class="py-3 row ggap-4 justify-content-center">
             <!-- Card 1 -->
             <div class="col-lg-5 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 639,361</h3>
-                <p class="youtube-approach my-0">Total Online Revenue</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number">AED <span class="nexaBold">639,361</span></h3>
+                <p class="my-0 youtube-approach">Total Online Revenue</p>
                 <p class="mt-1">
                   +22.45% increase from previous period </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-166.svg" class="border-img borderr-top" alt="">
@@ -745,9 +902,9 @@ if (have_posts()) :
 
             <!-- Card 2 -->
             <div class="col-lg-5 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">AED 210,810</h3>
-                <p class="youtube-approach my-0">Total Ad Spend</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number">AED <span class="nexaBold">210,810</span></h3>
+                <p class="my-0 youtube-approach">Total Ad Spend</p>
                 <p class="mt-1">
                   +16.77% increase from previous period </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-166.svg" class="border-img borderr-top" alt="">
@@ -761,12 +918,12 @@ if (have_posts()) :
 
           </div>
 
-          <div class="row ggap-4 py-3 justify-content-center ">
+          <div class="py-3 row ggap-4 justify-content-center ">
             <!-- Card 1 -->
             <div class="col-lg-5 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">3.5 K</h3>
-                <p class="youtube-approach my-0">Ranked Keywords</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number"><span class="nexaBold">3.5</span> K</h3>
+                <p class="my-0 youtube-approach">Ranked Keywords</p>
                 <p class="mt-1">
                   +40% YoY </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-166.svg" class="border-img borderr-top" alt="">
@@ -779,9 +936,9 @@ if (have_posts()) :
 
             <!-- Card 2 -->
             <div class="col-lg-5 col-md-6">
-              <div class="challenge-card stats text-center">
-                <h3 class="stat-number">303%</h3>
-                <p class="youtube-approach my-0">MER</p>
+              <div class="text-center challenge-card stats">
+                <h3 class="stat-number"><span class="nexaBold">303%</span></h3>
+                <p class="my-0 youtube-approach">MER</p>
                 <p class="mt-1">
                   +4.76% improvement in efficiency </p>
                 <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-166.svg" class="border-img borderr-top" alt="">
@@ -792,24 +949,24 @@ if (have_posts()) :
               </div>
             </div>
           </div>
-          <p class=" results-note text-center mb-2 mt-5">The second phase of scaling delivered continued growth with improving efficiency, validating our approach to controlled expansion.</p>
+          <p class="mt-5 mb-2 text-center results-note">The second phase of scaling delivered continued growth with improving efficiency, validating our approach to controlled expansion.</p>
         </div>
       </section>
 
 
-      <section class="ruban-section py-5 position-relative paid-growth pf edited-desktop-banner">
+      <section class="py-5 ruban-section position-relative paid-growth pf edited-desktop-banner bg-custom-blue line-top divider-1-bottom">
         <div class="container mt-5">
-          <h5 class="usc-sec-title white-color mb-5 " data-aos="fade-right">The L1-L2-L3 Funnel Strategy</h5>
+          <h5 class="mb-5 usc-sec-title white-color " data-aos="fade-right">The L1-L2-L3 Funnel Strategy</h5>
           <div>
 
-            <div class="ruban-div mb-5">
+            <div class="mb-5 ruban-div">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-168.svg" class="ruban-imabe">
               <div class="ruban-text">
                 <p class="youtube-approach white-color">Level 1: New Customer Acquisition</p>
                 <p class="results-note white-color">Broad targeting parameters focused on reaching potential customers who match our ideal customer profile but have not yet engaged with the brand</p>
               </div>
             </div>
-            <div class="ruban-div right-margin mb-4">
+            <div class="mb-4 ruban-div right-margin">
               <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Group-169.svg" class="ruban-imabe">
               <div class="ruban-text">
                 <p class="youtube-approach white-color">Level 2: Engagement Deepening</p>
@@ -832,10 +989,10 @@ if (have_posts()) :
         </div>
       </section>
 
-      <section class="py-5 edited-mobile-banner ruban-section">
+      <section class="py-5 edited-mobile-banner ruban-section bg-custom-blue line-top divider-1-bottom position-relative ">
         <div class="container mt-5 playbookSection">
-          <h5 class="mb-5 usc-sec-title text-white text-center" data-aos="fade-right">The L1-L2-L3 Funnel Strategy</h5>
-          <div class="mb-3 row g-4">
+          <h5 class="mb-5 text-center text-white usc-sec-title" data-aos="fade-right">The L1-L2-L3 Funnel Strategy</h5>
+          <div class="mb-3 row g-4" data-aos="fade-right">
             <!-- Card 1 -->
             <div class="mb-5 col-lg-6 col-md-6 bookBoxContainer">
               <div class="flipImg">
@@ -861,7 +1018,7 @@ if (have_posts()) :
               </div>
             </div>
           </div>
-          <div class="mb-5 row justify-content-center">
+          <div class="mb-5 row justify-content-center" data-aos="fade-right">
             <!-- Card 3 -->
             <div class="mb-5 col-lg-6 col-md-6 bookBoxContainer">
               <div class="flipImg">
@@ -881,16 +1038,16 @@ if (have_posts()) :
       </section>
 
 
-      <section class=" py-5  position-relative  paid-growth">
+      <section class="py-5 position-relative paid-growth">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-3.svg" class="cloud-1">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/12/Cloud-5.svg" class="cloud-2">
         <div class="container mt-5">
-          <h5 class="usc-sec-title   mb-3" data-aos="fade-right">Eid Al Adha: Year-Over-Year Comparison</h5>
-          <div class="row py-3 ">
+          <h5 class="mb-3 usc-sec-title" data-aos="fade-right">Eid Al Adha: Year-Over-Year Comparison</h5>
+          <div class="py-3 row ">
             <!-- Card 1 -->
             <div class="col-12 col-md-6 col-lg-6 mobile-card">
               <div class="card-card">
-                <p class="youtube-approach mb-3">2024 PERFORMANCE</p>
+                <p class="mb-3 youtube-approach">2024 PERFORMANCE</p>
                 <ul class="mt-3 card-ul">
                   <li class="card-li ">AED 43,689 Total Revenue</li>
                   <li class="card-li">256% Media Efficiency Ratio</li>
@@ -907,9 +1064,9 @@ if (have_posts()) :
 
             </div>
             <!-- Card 2 -->
-            <div class="col-12 col-md-6 col-lg-6  mobile-card ">
+            <div class="col-12 col-md-6 col-lg-6 mobile-card ">
               <div class="card-card">
-                <p class="youtube-approach mb-3">2025 PERFORMANCE</p>
+                <p class="mb-3 youtube-approach">2025 PERFORMANCE</p>
                 <ul class="mt-3 card-ul">
                   <li class="card-li">AED 99,731 Total Revenue (+128%)</li>
                   <li class="card-li">397% Media Efficiency Ratio (+55%)</li>
@@ -927,11 +1084,11 @@ if (have_posts()) :
       </section>
 
 
-      <section class="py-5 pf edited-red-back position-relative paid-growth">
+      <section class="py-5 pf position-relative paid-growth bg-custom-orange line-top divider-1-bottom">
         <div class="container mt-5">
-          <h5 class="usc-sec-title text-white mb-5" data-aos="fade-right">Key Learnings & Future Opportunities </h5>
+          <h5 class="mb-5 text-white usc-sec-title z-index-1" data-aos="fade-right">Key Learnings & Future Opportunities </h5>
 
-          <div class="row g-4 mb-5">
+          <div class="mb-5 row g-4 z-index-1">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
@@ -960,7 +1117,7 @@ if (have_posts()) :
             </div>
           </div>
 
-          <div class="row g-4">
+          <div class="row g-4 z-index-1">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
@@ -992,14 +1149,53 @@ if (have_posts()) :
       </section>
 
 
+      <?php
+      $last_section_group = get_field('last_section'); // Assuming 'analytics' is the field name
+      $left_title = '';
+      $center_title_image = '';
+      $center_description = '';
+      $center_small_image = '';
+      if ($last_section_group) {
+        $left_title = $last_section_group['left_title']; // Subfield 'title'
+        $center_title_image = $last_section_group['center_title_image']; // Subfield 'description'
+        $center_description = $last_section_group['center_description']; // Subfield 'title'
+        $center_small_image = $last_section_group['center_small_image']; // Subfield 'description'
+      }
+      ?>
+      <section class="usc-end-section" data-aos="fade-up">
+        <img class="yellow-cloud" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Cloud-green-1.png">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 last-col-1">
+              <img class="top-starts" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Group-5.svg" />
+              <p><?php echo $left_title; ?></p>
+              <img class="bottom-quota" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Group-7.svg">
+            </div>
+            <div class="col-md-6 last-col-2">
+              <img class="top-quota" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Frame-7.svg">
+              <div class="content-c-bio" style="width:100%;height:auto;">
+                <div class="usc-header-bio">
+                  <img class="ucs-small-img" src="<?php echo $center_small_image; ?>">
+                  <img src="<?php echo $center_title_image; ?>">
+                </div>
+                <p><?php echo $center_description; ?></p>
+              </div>
+              <div class="btn-section">
+                <a class="seo-btn" href="https://petrikorsolutions.com/services/seo-agency/">Do SEO</a>
+                <a class="sem-btn" href="https://petrikorsolutions.com/services/search-engine-marketing-sem/">Get SEM</a>
+              </div>
+            </div>
+          </div>
+        </div>
 
+      </section>
 
       <div class="divider-blog-before">
         <img style="width:100%;height:25px;" src="https://petrikorsolutions.com/wp-content/themes/petrikor/assets/img/divider-blog-big.png" />
       </div>
-      <div class="lets_talk-section  bg-image bg-image-fixed has-clouds lazyloaded" data-clouds="has-clouds" data-bg="" style="background-image: url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20500%20300%22%3E%3C/svg%3E);">
+      <div class="lets_talk-section bg-image bg-image-fixed has-clouds lazyloaded" data-clouds="has-clouds" data-bg="" style="background-image: url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20500%20300%22%3E%3C/svg%3E);">
         <div class="d-flex flex-column justify-content-between align-items-center">
-          <p class="title pt-3 aos-init aos-animate" data-aos="zoom-in-up" style="color:#F1E4B2 !important;">Interested in working with us?</p>
+          <p class="pt-3 title aos-init aos-animate" data-aos="zoom-in-up" style="color:#F1E4B2 !important;">Interested in working with us?</p>
           <div class="content aos-init aos-animate" data-aos="zoom-in-up" style="text-align:center;">
             <h4><span style="color: #F1E4B2;">Tell Us Your Problem</span></h4>
             <h4><span style="color: #F1E4B2;">and Get The Best Services for You</span></h4>

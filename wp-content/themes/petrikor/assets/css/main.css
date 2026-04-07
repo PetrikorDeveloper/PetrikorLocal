@@ -7575,7 +7575,7 @@ p:has(.before-end-section-seo-dub) {
   background-size: contain;
   background-position: top;
   background-repeat: no-repeat;
-  height: 70vh;
+  /* height: 70vh; */
 }
 .faq-card {
   position: absolute;
@@ -7750,3 +7750,48 @@ p:has(.before-end-section-seo-dub) {
     font-size: 14px;
   }
 }
+@media (min-width: 992px) {
+  .faq-card-height {
+    height: 500px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .faq-card-height {
+    height: auto !important;
+  }
+  .faq {
+    height: auto !important;
+  }
+  .faq .playbookSection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: relative !important;
+  }
+  .faq-card {
+    position: relative !important;
+    width: calc(50% - 0.75rem) !important;
+    /* height: auto !important; */
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .faq-card .faq-answer {
+    flex: 1;
+  }
+  .faq-question {
+    padding: 2rem 2rem;
+  }
+  .faq-answer {
+    padding: 2.5rem 1.5rem;
+    width: 95%;
+    margin-left: 0.5rem;
+    background-attachment: fixed;
+  }
+}
+

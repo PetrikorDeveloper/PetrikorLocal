@@ -76,11 +76,11 @@ if (have_posts()) :
       <?php if ($display_header_image == 'true') : ?>
         <header class="page-top-section has-clouds desktop-banner">
           <section class="header-img edited-header-img" style="<?= esc_attr($style); ?>" data-aos="fade-down">
-            <div class="container">
+            <div class="container h-md-100">
               <div class="page-title edited-width" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="200"
                 data-aos-easing="ease-in-sine">
                 <?= wp_kses_post($title); ?>
-                <p class="desc-desc">How our full-funnel SEO & SEM strategy helped a luxury niche perfume retailer in UAE scale their online performance, turning struggling digital channels into powerful revenue generators.</p>
+                <p class="desc-desc">This Luxury Perfume SEO & SEM Case Study UAE shows how Petrikor executed a full-funnel SEO and SEM strategy to turn underperforming channels into revenue-driven digital marketing results, including a 5.5× paid revenue lift in 4 months.</p>
                 <div class="flex-riv-row-ch2 justify-content-start edited-buttons ">
                   <a href="#contact-">Request a Strategy Session</a>
                   <a href="/case-studies/">All Case Studies</a>
@@ -117,7 +117,7 @@ if (have_posts()) :
 
       <?php if ($display_header_image == 'true') : ?>
         <header class="page-top-section has-clouds mobile-banner">
-          <section class=" edited-header-img-mobile" style="<?= esc_attr($style); ?>;background-image:url(https://petrikorsolutions.com/wp-content/uploads/2026/01/Mask-group-24.webp)" data-aos="fade-down">
+          <section class=" edited-header-img-mobile" style="<?= esc_attr($style); ?>;background-image:url(https://petrikorsolutions.com/wp-content/uploads/2026/01/Mask-group-2-1.png)" data-aos="fade-down">
             <div class="container">
               <div class="page-title edited-width" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="200"
                 data-aos-easing="ease-in-sine">
@@ -128,7 +128,7 @@ if (have_posts()) :
             </div>
           </section>
           <div class="container mobile-buttons">
-            <p class="desc-desc text-center">How our full-funnel SEO & SEM strategy helped a luxury niche perfume retailer in UAE scale their online performance, turning struggling digital channels into powerful revenue generators.</p>
+            <p class="text-center desc-desc">This Luxury Perfume SEO & SEM Case Study UAE shows how Petrikor executed a full-funnel SEO and SEM strategy to turn underperforming channels into revenue-driven digital marketing results, including a 5.5× paid revenue lift in 4 months.</p>
             <div class="flex-riv-row-ch2 justify-content-center edited-buttons ">
               <a href="#contact-">Request a Strategy Session</a>
               <a href="/case-studies/">All Case Studies</a>
@@ -169,9 +169,17 @@ if (have_posts()) :
 
           @media (max-width:479px) {
             .mobile-buttons .flex-riv-row-ch2 a:nth-of-type(2) {
-              padding: 30px 17px !important;
+              padding: 20px 17px !important;
             }
 
+          }
+
+          @media (min-width:1200px) {
+
+            .header-img {
+              aspect-ratio: 2.37;
+              max-width: 100%;
+            }
           }
 
           .edited-header-img-mobile {
@@ -183,12 +191,85 @@ if (have_posts()) :
 
             background-attachment: scroll;
           }
+
+          .bg-size-contain {
+            background-size: contain;
+          }
+
+          .cloud-bg-centered {
+            background-image: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-2-1.png');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+          }
+
+          .bg-custom-yellow {
+            background-color: #e8c5834d;
+            position: relative;
+          }
+
+          .text-black {
+            color: #000000 !important;
+          }
+
+          .divider-1-bottom:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: auto;
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Frame-3.svg') no-repeat center top;
+            aspect-ratio: 23.8;
+            background-size: 100%;
+            transform: translateY(100%);
+          }
+
+          .line-top:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 100%;
+            aspect-ratio: 84 / 1;
+            background: url('https://petrikorsolutions.com/wp-content/uploads/2026/01/Vector-1.svg') no-repeat center bottom;
+            background-size: cover;
+            z-index: 1;
+            transform: translateY(-50%);
+            top: 0;
+          }
+
+          .phase2-section {
+            background-position: right bottom;
+            background-size: 30%;
+          }
+
+          .bg-position-top {
+            background-position: right top;
+          }
+
+          .half-yellow-divider {
+            width: 100%;
+            position: absolute;
+            z-index: 111;
+          }
+
+          @media (min-width: 768px) {
+            .h-md-100 {
+              height: 100%;
+            }
+          }
+
+          .paid-growth .half-pyramid .challenge-card {
+            max-width: 100%;
+            height: -webkit-fill-available;
+          }
         </style>
       <?php endif; ?>
-      <section class="pb-5 challenge-section position-relative">
+      <section class="phase2-section position-relative">
         <div class="container mt-5">
-          <h5 class="usc-sec-title mb-5" data-aos="fade-right">Project Overview</h5>
-          <div class="row g-4 mb-5">
+          <h2 class="mb-3 usc-sec-title text-capitalize" data-aos="fade-right">SEO & PPC case study UAE</h2>
+          <p class="text-correct mb-5"> Petrikor is a performance-led digital marketing agency supporting brands across the UAE and wider GCC. We combine technical SEO, multilingual content strategy, and conversion-focused paid media to turn marketing spend into measurable revenue—especially in high-intent seasons like Ramadan.</p>
+          <div class="mb-5 row g-4">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
@@ -250,21 +331,18 @@ if (have_posts()) :
         </div>
       </section>
 
-      <!-- Phase 1 Section -->
-      <section class=" py-5 position-relative">
-        <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Group-171-1-scaled.webp" class="w-100">
-      </section>
+
 
 
       <!-- Phase 2 Section -->
-      <section class="phase2-section pb-5">
+      <section class="pt-5 pb-2 phase2-section bg-size-contain">
         <div class="container text-center">
-          <h5 class="usc-sec-title mb-3" data-aos="fade-right">The Challenge</h5>
-          <p class="results-note mb-4 px-5 text-gray" data-aos="fade-right">
-            Despite selling luxury perfumes (a high-demand category), this retailer's digital presence was underperforming across both organic and paid channels. SEO lacked consistency between Arabic and English content, while paid campaigns suffered from poor structure and tracking.
+          <h2 class="mb-3 usc-sec-title text-capitalize" data-aos="fade-right">Luxury eCommerce marketing case study in the UAE</h2>
+          <p class="mb-4 px-md-5 mx-md-5 results-note text-gray" data-aos="fade-right">
+            Despite selling luxury perfumes (a high-demand category), this retailer's digital presence was underperforming across both organic and paid channels. <a href="https://petrikorsolutions.com/services/seo-agency/"><span class="text-bold">SEO</span></a> lacked consistency between Arabic and English content, while paid campaigns suffered from poor structure and tracking.
           </p>
-          <p class="results-note mb-4 px-5 text-gray" data-aos="fade-right">
-            Additionally, the website’s UX and UI did not meet luxury consumer expectations, impacting engagement and conversion. Leadership had no consolidated reporting system to connect ad spend with actual revenue, making ROI assessment nearly impossible. With a website migration approaching, these foundational issues needed urgent correction.
+          <p class="mb-4 px-md-5 mx-md-5 results-note text-gray" data-aos="fade-right">
+            Additionally, the website’s UX and UI did not meet luxury consumer expectations, impacting engagement and conversion. Leadership had no consolidated reporting system to connect <a href="https://petrikorsolutions.com/services/search-engine-marketing/"><span class="text-bold">ad spend</span></a> with actual revenue, making ROI assessment nearly impossible. With a website migration approaching, these foundational issues needed urgent correction.
           </p>
         </div>
       </section>
@@ -272,9 +350,10 @@ if (have_posts()) :
 
 
       <!-- Phase 3 Section -->
-      <section class="phase3-section pb-2 position-relative">
+      <section data-aos="fade-right" class="pb-2 phase3-section position-relative cloud-bg-centered">
         <div class="container mt-5">
-          <div class="row g-4 mb-5">
+          <h2 class="mb-5 usc-sec-title text-capitalize" data-aos="fade-right">Our SEO Strategy</h2>
+          <div class="mb-5 row g-4">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6">
               <div class="challenge-card">
@@ -326,22 +405,24 @@ if (have_posts()) :
       </section>
 
       <!-- Results Section -->
-      <section class="py-5 half-pyramid ">
+      <section data-aos="fade-right" class="py-5 half-pyramid phase2-section bg-position-top">
         <div class="container">
+          <h2 class="mb-5 usc-sec-title text-capitalize" data-aos="fade-right">Our SEM Approach</h2>
+
           <div class="row ">
             <div class="col-md-12 col-lg-5">
-              <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/a-sleek-conceptual-product-advertisement_o0G-rGGHSAmEqZsokrWGhg_57SY_jU6SHOhf6WpVK9LVw-1-1-1-1.png" class="half-pyramid-image">
+              <img src="https://petrikorsolutions.com/wp-content/uploads/2026/01/a-sleek-conceptual-product-advertisement_o0G-rGGHSAmEqZsokrWGhg_57SY_jU6SHOhf6WpVK9LVw-1-1-1.webp" class="half-pyramid-image">
             </div>
             <div class="col-md-12 col-lg-7">
-              <div class=" mb-3">
+              <div class="mb-3 ">
                 <h5 class="challenge-title">Rebuild for Control</h5>
                 <p class="border-accent-edited-red results-note text-gray">Restructured campaigns for more effective targeting across platforms, utilizing different campaign types with a bottom funnel focus. Fixed tracking parameters and aligned with back-end purchase data for more accurate reporting</p>
               </div>
-              <div class="rebuild ml-4 mb-3">
+              <div class="mb-3 ml-4 rebuild">
                 <h5 class="challenge-title">Optimize for Efficiency</h5>
                 <p class="border-accent-edited-yellow results-note text-gray">Tested multiple creative variations, audience segments, and bidding strategies with bottom funnel focus. Special attention given to Ramadan period, adapting to seasonal shopping behaviors.</p>
               </div>
-              <div class="rebuild ml-5">
+              <div class="ml-5 rebuild">
                 <h5 class="challenge-title">Scale with Insight</h5>
                 <p class="border-accent-edited-blue results-note text-gray">Built custom dashboards tracking ROAS, MER, and platform-specific trends, giving leadership clear visibility into the relationship between ad spend and revenue for the first time.</p>
               </div>
@@ -356,33 +437,33 @@ if (have_posts()) :
 
 
       <!-- Key Takeaways Section -->
-      <section class="takeaways-section py-5">
+      <section data-aos="fade-up" class="py-5 mb-5 bg-custom-yellow divider-1-bottom line-top">
         <div class="container">
-          <h5 class="usc-sec-title mb-4 text-center">Remarkable Results</h5>
+          <h2 class="mb-4 text-center usc-sec-title text-capitalize">Revenue-driven digital marketing results in the UAE</h2>
 
           <div class="row g-4">
             <!-- Card 1 -->
-            <div class="col-lg-3 col-md-6 stats text-center ">
+            <div class="text-center col-lg-3 col-md-6 stats ">
               <h3 class="stat-number red">5.5x</h3>
               <p class="stat-title red">Revenue Increase</p>
               <p class="result-note text-gray">Revenue from paid channels jumped from AED 90,000 to over AED 499,000 in just four months.</p>
             </div>
 
             <!-- Card 2 -->
-            <div class="col-lg-3 col-md-6 stats text-center">
+            <div class="text-center col-lg-3 col-md-6 stats">
               <h3 class="stat-number light-green">31%</h3>
               <p class="stat-title light-green"> ROAS Growth</p>
               <p class="result-note text-gray">Return on ad spend improved from 2.5x to 3.28x, demonstrating significantly stronger campaign targeting and efficiency.</p>
             </div>
 
             <!-- Card 3 -->
-            <div class="col-lg-3 col-md-6 stats text-center ">
+            <div class="text-center col-lg-3 col-md-6 stats ">
               <h3 class="stat-number green">790%</h3>
               <p class="stat-title green ">Ramadan MER</p>
               <p class="result-note text-gray">Media efficiency ratio peaked during the critical Ramadan shopping season, with good performance continuing in Q2</p>
             </div>
 
-            <div class="col-lg-3 col-md-6 stats text-center ">
+            <div class="text-center col-lg-3 col-md-6 stats ">
               <h3 class="stat-number text-gray">39%</h3>
               <p class="stat-title text-gray">Revenue Contribution</p>
               <p class="result-note text-gray">Paid media's share of total online revenue grew from just 4.5% to 39% year-over-year—a transformation in sales attribution.</p>
@@ -393,17 +474,17 @@ if (have_posts()) :
         </div>
       </section>
 
-      <section class="py-5 half-pyramid position-relative">
+      <section data-aos="fade-right" class="py-5 half-pyramid position-relative">
         <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/ChatGPT-Image-Aug-15-2025-04_58_40-PM-1.png" class="settings-image">
         <div class="container">
-          <h5 class="usc-sec-title mb-5">What Made It Work</h5>
+          <h2 class="mb-5 usc-sec-title text-capitalize">What Made It Work</h2>
           <div class="row ">
             <div class="col-md-12 col-lg-8">
-              <div class="row g-4 mb-2">
+              <div class="mb-2 row ">
                 <!-- Card 1 -->
                 <div class="col-lg-6 col-md-6">
                   <div class="challenge-card">
-                    <h5 class="challenge-title red mb-1">Focus on Fundamentals</h5>
+                    <h5 class="mb-1 challenge-title red">Focus on Fundamentals</h5>
                     <p>
                       We prioritized fixing what truly matters—tracking integrity, campaign structure, visibility, and alignment with actual buying behavior—instead of chasing vanity metrics.
                     </p>
@@ -417,7 +498,7 @@ if (have_posts()) :
                 <!-- Card 2 -->
                 <div class="col-lg-6 col-md-6">
                   <div class="challenge-card">
-                    <h5 class="challenge-title red mb-1">Seasonal Agility</h5>
+                    <h5 class="mb-1 challenge-title red">Seasonal Agility</h5>
                     <p>
                       Campaigns adapted in real-time to the Ramadan surge and subsequent seasonal patterns, maintaining efficiency through market fluctuations. </p>
                     <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -428,11 +509,11 @@ if (have_posts()) :
                 </div>
               </div>
 
-              <div class="row g-4">
+              <div class="row ">
                 <!-- Card 1 -->
                 <div class="col-lg-6 col-md-6">
                   <div class="challenge-card">
-                    <h5 class="challenge-title red mb-1">Bilingual Excellence</h5>
+                    <h5 class="mb-1 challenge-title red">Bilingual Excellence</h5>
                     <p>
                       Our SEO and content strategies respected language-specific nuances, with proper keyword mapping and intent analysis in both Arabic and English. </p>
                     <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -445,7 +526,7 @@ if (have_posts()) :
                 <!-- Card 2 -->
                 <div class="col-lg-6 col-md-6">
                   <div class="challenge-card postion-relative">
-                    <h5 class="challenge-title red mb-1">Unified Reporting</h5>
+                    <h5 class="mb-1 challenge-title red">Unified Reporting</h5>
                     <p>
                       We replaced scattered platform metrics with consolidated performance dashboards that connected spend directly to sales outcomes. </p>
                     <img src="https://petrikorsolutions.com/wp-content/uploads/2025/10/Group-132.svg" class="border-img borderr-top" alt="">
@@ -461,27 +542,27 @@ if (have_posts()) :
         </div>
       </section>
 
-      <section class="new-section py-5">
+      <section data-aos="fade-up" class="py-5 bg-custom-yellow line-top">
         <div class="container">
-          <h5 class="usc-sec-title pt-5 pb-3">Key Takeaways for Luxury Marketers</h5>
+          <h2 class="pt-5 pb-3 usc-sec-title text-capitalize">Key Takeaways for Luxury Marketers</h2>
 
-          <div class="row g-4 pb-5 pt-2">
+          <div class="pt-2 pb-md-5 row g-4">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6 stats ">
               <div class="d-flex align-items-start justify-content-start ">
-                <p class="number-text mr-3 edited-number">1</p>
+                <p class="mr-3 number-text edited-number">1</p>
                 <div class="">
-                  <h5 class="challenge-title  mb-2">Fix Your Foundation First</h5>
-                  <p class="result-result">Whether SEO or SEM, foundational technical hygiene is what unlocks sustainable growth. Proper tracking, campaign structure, and clear KPIs aren't optional—they're essential prerequisites.</p>
+                  <h5 class="mb-2 challenge-title">Fix Your Foundation First</h5>
+                  <p class="result-result">Whether <a href="https://petrikorsolutions.com/services/seo-agency/"><span class="text-bold text-black">SEO</span></a> or <a href="https://petrikorsolutions.com/services/search-engine-marketing/"><span class="text-bold text-black">SEM</span></a>, foundational technical hygiene is what unlocks sustainable growth. Proper tracking, campaign structure, and clear KPIs aren't optional—they're essential prerequisites.</p>
                 </div>
               </div>
 
             </div>
             <div class="col-lg-6 col-md-6 stats ">
               <div class="d-flex align-items-start justify-content-start ">
-                <p class="number-text mr-3">2</p>
+                <p class="mr-3 number-text">2</p>
                 <div class="">
-                  <h5 class="challenge-title mb-2">Simplify Your Data Approach</h5>
+                  <h5 class="mb-2 challenge-title">Simplify Your Data Approach</h5>
                   <p class="result-result">Complex reporting often obscures actionable insights. By aligning metrics with real business outcomes, we helped the team focus on what drives revenue.</p>
                 </div>
               </div>
@@ -490,13 +571,13 @@ if (have_posts()) :
 
 
           </div>
-          <div class="row g-4 py-5">
+          <div class="py-5 row g-4">
             <!-- Card 1 -->
             <div class="col-lg-6 col-md-6 stats ">
               <div class="d-flex align-items-start justify-content-start ">
-                <p class="number-text mr-3">3</p>
+                <p class="mr-3 number-text">3</p>
                 <div class="">
-                  <h5 class="challenge-title mb-2">Prepare for High-Intent Seasons</h5>
+                  <h5 class="mb-2 challenge-title">Prepare for High-Intent Seasons</h5>
                   <p class="result-result">For luxury retail in the UAE, periods like Ramadan represent disproportionate growth opportunities. Having the right campaigns, offers, and landing experiences ready made a measurable difference.</p>
                 </div>
               </div>
@@ -504,9 +585,9 @@ if (have_posts()) :
             </div>
             <div class="col-lg-6 col-md-6 stats ">
               <div class="d-flex align-items-start justify-content-start ">
-                <p class="number-text mr-3">4</p>
+                <p class="mr-3 number-text">4</p>
                 <div class="">
-                  <h5 class="challenge-title mb-2">Strategy Outperforms Budget Size</h5>
+                  <h5 class="mb-2 challenge-title">Strategy Outperforms Budget Size</h5>
                   <p class="result-result">Even as overall market sales decreased year-over-year, our optimized channels delivered higher efficiency and greater revenue contribution—proving that smarter structure beats bigger budgets.</p>
                 </div>
               </div>
@@ -519,9 +600,6 @@ if (have_posts()) :
 
         </div>
       </section>
-      <div class="divider-talk-portfolio divider-blog-after">
-        <img style="width:100%;height:25px;" src="https://petrikorsolutions.com/wp-content/uploads/2026/01/Vector-10.svg" />
-      </div>
       <?php
       $last_section_group = get_field('last_section'); // Assuming 'analytics' is the field name
       $left_title = '';
@@ -535,41 +613,44 @@ if (have_posts()) :
         $center_small_image = $last_section_group['center_small_image']; // Subfield 'description'
       }
       ?>
-      <section class="usc-end-section" data-aos="fade-up">
-        <img class="yellow-cloud" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Cloud-green-1.png">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-6 last-col-1">
-              <img class="top-starts" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Group-5.svg" />
-              <p><?php echo $left_title; ?></p>
-              <img class="bottom-quota" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Group-7.svg">
-            </div>
-            <div class="col-md-6 last-col-2">
-              <img class="top-quota" src="https://petrikorsolutions.com/wp-content/uploads/2023/10/Frame-7.svg">
-              <div class="content-c-bio">
-                <div class="usc-header-bio">
-                  <img class="ucs-small-img" src="<?php echo $center_small_image; ?>">
-                  <img src="<?php echo $center_title_image; ?>">
-                </div>
-                <p><?php echo $center_description; ?></p>
-              </div>
-              <div class="btn-section">
-                <a class="seo-btn" href="https://petrikorsolutions.com/services/seo-agency/">Do SEO</a>
-                <a class="sem-btn" href="https://petrikorsolutions.com/services/search-engine-marketing-sem/">Get SEM</a>
-              </div>
-            </div>
+
+      <section class="py-5 my-5 faq ">
+
+        <div class="container mt-5 playbookSection position-relative h-100">
+          <h2 class="mb-5 usc-sec-title" data-aos="fade-right">Frequently Asked Questions (FAQ)</h2>
+          <div class="faq-card card-1">
+            <p class="text-correct text-white mb-0 faq-question"><span class="text-bold">Does this SEO & SEM strategy work for other luxury brands?</span></p>
+            <p class="text-correct mb-0 faq-answer">Yes, because the framework is built around fundamentals: technical SEO hygiene, bilingual intent mapping, accurate tracking, and bottom-funnel campaign structure. The exact channels and creatives change by category, but the full-funnel approach scales well across luxury retail in the GCC.</p>
+          </div>
+          <div class="faq-card card-2">
+            <p class="text-correct text-white mb-0 faq-question"><span class="text-bold">How long did it take to see measurable results?</span></p>
+            <p class="text-correct mb-0 faq-answer">Early efficiency improvements typically appear within weeks once tracking and campaign structure are fixed. In this project, paid-channel revenue climbed from AED 90,000 to AED 499,000+ within four months, alongside ROAS improvement from 2.5x to 3.28x.</p>
+          </div>
+          <div class="faq-card card-3">
+            <p class="text-correct text-white mb-0 faq-question"><span class="text-bold">Which channels delivered the biggest impact?</span></p>
+            <p class="text-correct mb-0 faq-answer">The biggest impact came from aligning Google and Meta paid media with accurate purchase attribution, then optimizing toward bottom-funnel outcomes. SEO work supported performance by improving site health, multilingual consistency, and search-intent-aligned content.</p>
+          </div>
+          <div class="faq-card card-4">
+            <p class="text-correct text-white mb-0 faq-question"><span class="text-bold">What changed in tracking to connect ad spend to revenue?</span></p>
+            <p class="text-correct mb-0 faq-answer">We standardized UTMs, aligned platform reporting with back-end purchase data, and built a unified dashboard so leadership could see ROAS, MER, and revenue contribution in one place.</p>
+          </div>
+          <div class="faq-card card-5">
+            <p class="text-correct text-white mb-0 faq-question"><span class="text-bold">How did you adapt campaigns for Ramadan shopping behavior in the UAE?</span></p>
+            <p class="text-correct mb-0 faq-answer">We adjusted budgets, bidding, creatives, and audience segmentation around high-intent demand spikes, then monitored MER and ROAS daily to preserve efficiency through the season.</p>
           </div>
         </div>
 
       </section>
 
 
-      <div class="divider-blog-before">
+
+
+      <div class="divider-blog-before" style="position:relative;z-index:5;">
         <img style="width:100%;height:25px;" src="https://petrikorsolutions.com/wp-content/themes/petrikor/assets/img/divider-blog-big.png" />
       </div>
-      <div class="lets_talk-section  bg-image bg-image-fixed has-clouds lazyloaded" data-clouds="has-clouds" data-bg="" style="background-image: url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20500%20300%22%3E%3C/svg%3E);">
+      <div class="lets_talk-section bg-image bg-image-fixed has-clouds lazyloaded" data-clouds="has-clouds" data-bg="" style="background-image: url(data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20500%20300%22%3E%3C/svg%3E);z-index:5;">
         <div class="d-flex flex-column justify-content-between align-items-center">
-          <p class="title pt-3 aos-init aos-animate" data-aos="zoom-in-up" style="color:#F1E4B2 !important;">Interested in working with us?</p>
+          <p class="pt-3 title aos-init aos-animate" data-aos="zoom-in-up" style="color:#F1E4B2 !important;">Interested in working with us?</p>
           <div class="content aos-init aos-animate" data-aos="zoom-in-up" style="text-align:center;">
             <h4><span style="color: #F1E4B2;">Tell Us Your Problem</span></h4>
             <h4><span style="color: #F1E4B2;">and Get The Best Services for You</span></h4>
@@ -648,6 +729,26 @@ if (have_posts()) :
       // Run on load and on resize
       window.addEventListener('load', setEqualHeights);
       window.addEventListener('resize', setEqualHeights);
+
+      // FAQ card click functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const faqCards = document.querySelectorAll('.faq-card');
+
+        faqCards.forEach(card => {
+          card.addEventListener('click', function() {
+            // Check if card is already active
+            const isActive = this.classList.contains('active');
+
+            // Remove active class from all cards
+            faqCards.forEach(c => c.classList.remove('active'));
+
+            // If card wasn't active, add active class to clicked card
+            if (!isActive) {
+              this.classList.add('active');
+            }
+          });
+        });
+      });
     </script>
 <?php
   endwhile;

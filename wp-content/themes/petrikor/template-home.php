@@ -200,60 +200,7 @@ $lang = get_bloginfo("language");
         </div>
 
     <?php endif; ?>
-    <?php $our_full_capabilities = get_field('our_full_capabilities'); ?>
-    <?php if ($our_full_capabilities['display'] == 'true') : ?>
-        <div class="our_full_capabilities-section bg-image bg-image-fixed has-clouds" data-clouds="has-clouds" id="services" style="background-image: url(<?= $our_full_capabilities['background']; ?>);">
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-6 mr-auto pt-5 pb-5">
-                        <h3 class="site-title gray pt-3" data-aos="fade-down"><?= $our_full_capabilities['title']; ?></h3>
-                    </div>
-                </div>
-                <?php $services = $our_full_capabilities['services']; ?>
-                <?php if ($services) : ?>
-                    <div class="row">
-                        <?php
-                        $z = 0;
-                        $zz = 100;
-                        $data_aos = ['zoom-in-left', 'zoom-in-down', 'zoom-in-right'];
-                        foreach ($services as $service) :
-                            $icon = $service['icon'];
-                            $title = $service['title'];
-                            $content = $service['content'];
-                            $link = $service['link'];
-                        ?>
-                            <div class="col-sm-4" data-aos="<?= $data_aos[$z]; ?>" data-aos-delay="<?= $zz + 100 ?>">
-                                <div class="service">
-                                    <i class="bg-image icon mb-2 <?= str_replace(' ', '-', strtolower($title)); ?>" style="background-image: url(<?= $icon; ?>)"></i>
-                                    <a href="<?php if ($link) : echo $link['url'];
-                                                endif; ?>">
-                                        <h4 class="title mb-2"><?= $title; ?></h4>
-                                    </a>
-                                    <div class="content">
-                                        <?= $content; ?>
-                                        <?php
-                                        if ($link) :
-                                            $link_url = $link['url'];
-                                            $link_title = $link['title'];
-                                            $link_target = $link['target'] ? $link['target'] : '_self';
-                                        ?>
-                                            <a class="read-more" href="<?php echo esc_url($link_url); ?>" target="<?php echo esc_attr($link_target); ?>"><?php echo esc_html($link_title); ?></a>
-                                        <?php endif; ?>
-                                    </div>
-
-                                </div>
-                            </div>
-                            <?php $z == 2 ? $z = 0 : $z++; ?>
-                        <?php endforeach; ?>
-                    </div>
-                <?php endif; ?>
-            </div>
-            <?php if ($our_full_capabilities['has_clouds'] == 'true') : ?>
-                <?php get_template_part('template-parts/content', 'clouds'); ?>
-            <?php endif; ?>
-        </div>
-
-    <?php endif; ?>
+    <?php include __DIR__ . '/new-sections/newServices.php'; ?>
     <?php $we_work_with = get_field('we_work_with'); ?>
     <?php if ($we_work_with['display'] == 'true') : ?>
         <div class="we_work_with-section bg-image bg-image-fixed has-clouds" id="our-clients" data-clouds="has-clouds" style="background-image: url(<?= $we_work_with['background']; ?>);">
@@ -350,8 +297,6 @@ $lang = get_bloginfo("language");
                     <!-- Nav tabs -->
                     <?php if ($terms) : ?>
                         <div id="js-grid-masonry-projects" class="cbp">
-                            <!-- Add by rim -->
-                            <?php $i = 0; ?>
                             <?php
                             $args = array(
                                 'post_type' => 'case_studies',
@@ -480,9 +425,7 @@ $lang = get_bloginfo("language");
                 </div>
 
             </div>
-            <!-- if ($portfolio['has_clouds'] == 'true') :  -->
-            <!-- Edit by rim -->
-            <?php if (($portfolio['has_clouds'] ?? '') == 'true') :  ?>
+            <?php if ($portfolio['has_clouds'] == 'true') : ?>
                 <?php get_template_part('template-parts/content', 'clouds'); ?>
             <?php endif; ?>
 

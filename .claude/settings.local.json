@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -l 'Plugin Name:' /c/wamp64/www/petrikor/wp-content/plugins/*/index.php)",
+      "Bash(grep -E \"\\\\.php$\")",
+      "Bash(wc -l /c/wamp64/www/petrikor/wp-content/themes/petrikor/assets/js/*.js)",
+      "mcp__plugin_claude-mem_mcp-search__search",
+      "mcp__plugin_claude-mem_mcp-search__get_observations"
+    ]
+  }
+}

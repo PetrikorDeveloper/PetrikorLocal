@@ -110,6 +110,17 @@ add_filter('single_template', function ($single) {
         if ($post->ID == 3098) {
             return get_stylesheet_directory() . '/single-case_studies-3098.php';
         }
+        if ($post->ID == 3132) {
+            return get_stylesheet_directory() . '/single-case_studies-3132.php';
+        }
+    }
+    if ($post->post_type === 'services') {
+        if ($post->ID == 3134) {
+            return get_stylesheet_directory() . '/single-services-3134.php';
+        }
+        if ($post->ID == 3136) {
+            return get_stylesheet_directory() . '/single-services-3136.php';
+        }
     }
 
     return $single;

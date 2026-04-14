@@ -1,0 +1,17 @@
+@font-face {
+    font-family: 'Retroking';
+    src: url('../fonts/RetrokingRegular.woff2') format('woff2'),
+         url('../fonts/Retroking.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@tailwind components;
+@tailwind utilities;

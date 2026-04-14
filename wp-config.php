@@ -42,6 +42,10 @@ define( 'DB_COLLATE', '' );
 
 define('BASE_URL', 'http://localhost/petrikor/');
 
+//Add by rim
+define('WP_HOME', 'http://localhost/petrikor/PetrikorLocal');
+define('WP_SITEURL', 'http://localhost/petrikor/PetrikorLocal');
+
 /**#@+
  * Authentication unique keys and salts.
  *

@@ -1,0 +1,82 @@
+/*
+theme name: petrikor101
+Theme URI: http://example.com/lightweight-theme
+Author: Petrikor
+
+
+
+*/
+
+/* @font-face {
+    font-family: 'Retroking';
+    src: url('assets/fonts/RetrokingRegular.woff2') format('woff2'),
+        url('assets/fonts/Retroking.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+} */
+
+
+@font-face {
+    font-family: 'Retroking';
+    src:  url("./assets/fonts/RetrokingRegular.woff2") format("woff2"),
+    url("./assets/fonts/RetrokingRegular.woff") format("woff"),
+    url("./assets/fonts/RetrokingRegular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+} 
+
+@font-face {
+  font-family: "Retroking Rough";
+  src:
+    url("./assets/fonts/RetrokingRough.woff2") format("woff2"),
+    url("./assets/fonts/RetrokingRough.woff") format("woff"),
+    url("./assets/fonts/RetrokingRough.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+ 
+}
+
+/* .pages-heading {
+    font-family: 'Retroking', serif;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 0%;
+    color: #F1E4B2;
+
+} */
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Light.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    min-height: 99vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.page-width {
+    max-width: 1211px;
+    margin: auto;
+}
+
+/* tab links in footer should use the same light text color */
+.findus-tab {
+    color: #F5F2DB;
+}
+.findus-tab:visited {
+    color: #F5F2DB;
+}

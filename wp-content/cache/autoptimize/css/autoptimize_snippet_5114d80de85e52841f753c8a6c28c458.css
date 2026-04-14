@@ -1,0 +1,339 @@
+@font-face {
+  font-family: 'Retroking';
+
+  src: url(//localhost/petrikor/PetrikorLocal/wp-content/themes/petrikor101/assets/css/../fonts/RetrokingRegular.woff2) format('woff2'),
+         url(//localhost/petrikor/PetrikorLocal/wp-content/themes/petrikor101/assets/css/../fonts/Retroking.ttf) format('truetype');
+
+  font-weight: normal;
+
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto';
+
+  src: url(//localhost/petrikor/PetrikorLocal/wp-content/themes/petrikor101/assets/css/../fonts/Roboto-Light.ttf) format('truetype');
+
+  font-weight: 300;
+
+  font-style: normal;
+}
+
+.container {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+.pointer-events-none {
+  pointer-events: none !important;
+}
+
+.absolute {
+  position: absolute !important;
+}
+
+.relative {
+  position: relative !important;
+}
+
+.bottom-\[-59px\] {
+  bottom: -59px !important;
+}
+
+.bottom-\[0px\] {
+  bottom: 0px !important;
+}
+
+.right-\[0px\] {
+  right: 0px !important;
+}
+
+.z-10 {
+  z-index: 10 !important;
+}
+
+.z-20 {
+  z-index: 20 !important;
+}
+
+.mb-\[16px\] {
+  margin-bottom: 16px !important;
+}
+
+.mb-\[8px\] {
+  margin-bottom: 8px !important;
+}
+
+.mt-\[16px\] {
+  margin-top: 16px !important;
+}
+
+.block {
+  display: block !important;
+}
+
+.flex {
+  display: flex !important;
+}
+
+.inline-grid {
+  display: inline-grid !important;
+}
+
+.h-6 {
+  height: 1.5rem !important;
+}
+
+.w-6 {
+  width: 1.5rem !important;
+}
+
+.w-full {
+  width: 100% !important;
+}
+
+.max-w-\[530px\] {
+  max-width: 530px !important;
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+.flex-col {
+  flex-direction: column !important;
+}
+
+.place-items-center {
+  place-items: center !important;
+}
+
+.items-center {
+  align-items: center !important;
+}
+
+.justify-center {
+  justify-content: center !important;
+}
+
+.gap-2 {
+  gap: 0.5rem !important;
+}
+
+.bg-\[\#00677E\] {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(0 103 126 / var(--tw-bg-opacity, 1)) !important;
+}
+
+.bg-blue-600 {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1)) !important;
+}
+
+.bg-gray-100 {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1)) !important;
+}
+
+.\!text-left {
+  text-align: left !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+.font-\[\'Nunito\'\] {
+  font-family: 'Nunito' !important;
+}
+
+.font-retroking {
+  font-family: Retroking, sans-serif !important;
+}
+
+.font-roboto {
+  font-family: Roboto, sans-serif !important;
+}
+
+.text-5xl {
+  font-size: 3rem !important;
+  line-height: 1 !important;
+}
+
+.text-\[10px\] {
+  font-size: 10px !important;
+}
+
+.text-\[15\.2px\] {
+  font-size: 15.2px !important;
+}
+
+.text-\[15px\] {
+  font-size: 15px !important;
+}
+
+.text-\[20px\] {
+  font-size: 20px !important;
+}
+
+.text-\[\#878787\] {
+  --tw-text-opacity: 1 !important;
+  color: rgb(135 135 135 / var(--tw-text-opacity, 1)) !important;
+}
+
+.text-\[\#E8C583\] {
+  --tw-text-opacity: 1 !important;
+  color: rgb(232 197 131 / var(--tw-text-opacity, 1)) !important;
+}
+
+.text-\[\#F1E4B2\] {
+  --tw-text-opacity: 1 !important;
+  color: rgb(241 228 178 / var(--tw-text-opacity, 1)) !important;
+}
+
+.text-\[\#F5F2DB\] {
+  --tw-text-opacity: 1 !important;
+  color: rgb(245 242 219 / var(--tw-text-opacity, 1)) !important;
+}
+
+.underline {
+  text-decoration-line: underline !important;
+}
+
+.no-underline {
+  text-decoration-line: none !important;
+}
+
+@media (min-width: 768px) {
+  .md\:flex-row {
+    flex-direction: row !important;
+  }
+
+  .md\:justify-between {
+    justify-content: space-between !important;
+  }
+
+  .md\:gap-4 {
+    gap: 1rem !important;
+  }
+}
+
+.\[\&_\.current-menu-item\>a\]\:text-\[\#3b8290\] .current-menu-item>a {
+  --tw-text-opacity: 1 !important;
+  color: rgb(59 130 144 / var(--tw-text-opacity, 1)) !important;
+}
+
+.\[\&_\.current-menu-item\>a\]\:no-underline .current-menu-item>a {
+  text-decoration-line: none !important;
+}
+
+.hover\:\[\&_\.current-menu-item\>a\]\:underline .current-menu-item>a:hover {
+  text-decoration-line: underline !important;
+}
+
+.\[\&_a\]\:mx-\[10px\] a {
+  margin-left: 10px !important;
+  margin-right: 10px !important;
+}
+
+.\[\&_a\]\:px-\[10px\] a {
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+}
+
+.\[\&_a\]\:font-semibold a {
+  font-weight: 600 !important;
+}
+
+.\[\&_a\]\:uppercase a {
+  text-transform: uppercase !important;
+}
+
+.\[\&_a\]\:text-\[\#3b8290\] a {
+  --tw-text-opacity: 1 !important;
+  color: rgb(59 130 144 / var(--tw-text-opacity, 1)) !important;
+}
+
+.\[\&_a\]\:text-\[\#F5F2DB\] a {
+  --tw-text-opacity: 1 !important;
+  color: rgb(245 242 219 / var(--tw-text-opacity, 1)) !important;
+}
+
+.\[\&_a\]\:no-underline a {
+  text-decoration-line: none !important;
+}
+
+.\[\&_a\]\:transition-all a {
+  transition-property: all !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+
+.\[\&_a\]\:duration-\[400ms\] a {
+  transition-duration: 400ms !important;
+}
+
+.hover\:\[\&_a\]\:underline a:hover {
+  text-decoration-line: underline !important;
+}
+
+.\[\&_ul\]\:m-0 ul {
+  margin: 0px !important;
+}
+
+.\[\&_ul\]\:flex ul {
+  display: flex !important;
+}
+
+.\[\&_ul\]\:list-none ul {
+  list-style-type: none !important;
+}
+
+.\[\&_ul\]\:items-center ul {
+  align-items: center !important;
+}
+
+.\[\&_ul\]\:justify-start ul {
+  justify-content: flex-start !important;
+}
+
+.\[\&_ul\]\:p-0 ul {
+  padding: 0px !important;
+}
+
+.\[\&_ul\]\:text-left ul {
+  text-align: left !important;
+}
+
+.\[\&_ul\]\:text-\[15px\] ul {
+  font-size: 15px !important;
+}

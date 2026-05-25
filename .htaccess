@@ -6,11 +6,11 @@
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-RewriteBase /petrikor/
+RewriteBase /petrikor/PetrikorLocal/
 RewriteRule ^index\.php$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /petrikor/index.php [L]
+RewriteRule . /petrikor/PetrikorLocal/index.php [L]
 </IfModule>
 
 # END WordPress

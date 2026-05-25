@@ -9,10 +9,13 @@
 
 
     <?php wp_head() ?>
+
+    
 </head>
 
+
 <body <?php body_class(); ?>>
-    <header class=" w-full bg-gray-100">
+    <header class=" w-full bg-transparent  ">
     <div class="w-full page-width  text-[#878787] font-['Nunito'] text-[15.2px]">
 
         <nav class="

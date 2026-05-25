@@ -40,7 +40,7 @@ define( 'DB_CHARSET', 'utf8' );
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
 
-define('BASE_URL', 'http://localhost/petrikor/');
+define('BASE_URL', 'http://localhost/petrikor/PetrikorLocal/');
 
 //Add by rim
 define('WP_HOME', 'http://localhost/petrikor/PetrikorLocal');
@@ -88,7 +88,10 @@ $table_prefix = 'tba_';
  *
  * @link https://wordpress.org/support/article/debugging-in-wordpress/
  */
-define( 'WP_DEBUG', false );
+ define( 'WP_DEBUG', false );
+// define('WP_DEBUG', true);
+// define('WP_DEBUG_LOG', true);
+// define('WP_DEBUG_DISPLAY', true);
 
 /* Add any custom values between this line and the "stop editing" line. */
 
@@ -103,6 +106,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define('PLL_SYNC', false);
 set_time_limit(300);
+
 
 
 /** Sets up WordPress vars and included files. */

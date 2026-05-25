@@ -17,14 +17,14 @@ add_action('wp_enqueue_scripts', 'my_theme_enqueue_styles');
 // Register the menu location
 add_action('after_setup_theme', function () {
     register_nav_menus([
-        'primary' => __('Primary Menu', 'my-custom-theme'),
+        'primary' => __('Primary Menu', 'petrikor101'),
     ]);
 });
 // Registe the footer menu location
 add_action('after_setup_theme', function () {
     register_nav_menus([
-        'footer_sitemap' => __('Footer Sitemap', 'my-custom-theme'),
-        'footer_pages'   => __('Footer Pages', 'my-custom-theme'),
+        'footer_sitemap' => __('Footer Sitemap', 'petrikor101'),
+        'footer_pages'   => __('Footer Pages', 'petrikor101'),
     ]);
 });
 //js for footer

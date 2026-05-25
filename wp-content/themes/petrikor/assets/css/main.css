@@ -637,6 +637,10 @@ button:focus {
   text-transform: capitalize;
   width: 100%;
 }
+.top-header .site-title blockquote {
+  margin-bottom: 0 !important;
+  margin-top: 1.5rem;
+}
 /*.top-header .site-title * {*/
 /*  font-size: 2.3rem;*/
 /*}*/
@@ -1302,6 +1306,9 @@ button:focus {
   line-height: 1;
   font-family: "Retroking Rough", sans-serif;
   font-weight: bold;
+}
+.text-gold {
+  color: #e8c583 !important;
 }
 .page-top-section .header-img .page-title * {
   /*font-size: 3rem;*/
@@ -2890,7 +2897,9 @@ html {
     30 round !important;
 }
 .landing-page .section_2 {
+ 
   background-size: cover !important;
+
 }
 .landing-page .description-seo,
 .landing-page .description-sem,
@@ -4511,10 +4520,10 @@ a.no-style:hover {
   left: 0;
   width: 100%;
 }
-.title-case-studies-23 {
+.title-case-studies-26 {
   color: #00677e !important;
   font-family: Retroking !important;
-  font-size: 50px !important;
+  font-size: 40px !important;
   font-style: normal !important;
   font-weight: 400 !important;
   text-align: left !important;
@@ -4886,6 +4895,9 @@ footer .footer-widget li a:hover {
 .red-bg {
   color: #cc5541 !important;
 }
+.text-light-blue {
+  color: #5d9c99 !important;
+}
 .white-color {
   color: white !important;
 }
@@ -4986,7 +4998,7 @@ p:has(.before-end-section-seo-dub) {
     align-items: flex-end;
   }
   .title-case-studies-23 {
-    font-size: 34px !important;
+    font-size: 25px !important;
     line-height: 36px !important;
   }
   .col-for-analyse {
@@ -5652,6 +5664,81 @@ p:has(.before-end-section-seo-dub) {
   width: fit-content;
   height: fit-content;
 }
+/* Add by reem */
+.content a.cta2-btn {
+  color: #FFFFFF !important;
+  text-align: center;
+  font-family: "Retroking";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 10px 17px !important;
+  width: fit-content;
+  height: fit-content;
+}
+
+.content a.cta3-btn {
+  color: #FFFFFF !important;
+  text-align: center;
+  font-family: "Retroking";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 10px 17px !important;
+  width: fit-content;
+  height: fit-content;
+}
+a.cta2-btn-5 {
+  color: #FFFFFF !important;
+  text-align: center;
+  font-family: "Retroking";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 9px 35px !important;
+  width: fit-content;
+  height: fit-content;
+}
+
+p.cta2-btn-red5 {
+  color: #FFFFFF !important;
+    text-align: center;
+      font-family: "Nexa-bold";
+      font-size: 13px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 0;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      padding: 12px 10px !important;
+      width: fit-content;
+      height: fit-content;
+}
+.red-2-btn {
+background-image: url('../img/red-2-btn.png');
+}
+
+.blue-btn {
+  background-image: url('../img/blue-btn.png');
+}
+
+.blue-btn-5 {
+  background-image: url('../img/blue-btn-5.png');
+}
+.red-5-btn {
+  background-image: url('../img/red-5-btn.png');
+}
+
+/* End by reem */
 .red-btn {
   background: url(https://petrikorsolutions.com/wp-content/uploads/2024/05/red-btn.png);
 }
@@ -5977,6 +6064,7 @@ p:has(.before-end-section-seo-dub) {
 
   #our-packages .container {
     max-width: 100% !important;
+    
     padding-right: 0 !important;
     padding-left: 0 !important;
   }
@@ -6106,8 +6194,11 @@ p:has(.before-end-section-seo-dub) {
     padding: 15px;
   }
 
-  .challenge-title {
-    font-size: 18px;
+  /* .challenge-title {
+    font-size: 14px;
+  } */
+  .paid-growth .result-result {
+    font-size: 14px !important;
   }
 }
 .edited-width {
@@ -6208,9 +6299,9 @@ p:has(.before-end-section-seo-dub) {
 .stats .stat-number {
   font-family: "Retroking Rough", sans-serif;
   font-weight: 400;
-  font-size: 50px;
+  font-size: 40px;
   font-style: normal;
-  line-height: 60px;
+  line-height: 105%;
   color: #cc5541;
 }
 .pf.edited-pf .stats .stat-number {
@@ -6224,7 +6315,15 @@ p:has(.before-end-section-seo-dub) {
   font-size: 15px;
   margin-bottom: 0;
 }
-
+.text-bold {
+  font-family: "Nexa-Bold" !important;
+}
+.text-correct {
+  color: #000;
+  font-family: Nexa;
+  font-size: 20px;
+  font-weight: 400;
+}
 /* Suitcase */
 .suitcase-img {
   position: absolute;
@@ -6446,7 +6545,7 @@ p:has(.before-end-section-seo-dub) {
   }
 }
 .phase2-text {
-  font-size: 17px;
+  font-size: 14px;
   color: #000;
   font-weight: 600;
   font-family: Nexa !important;
@@ -6526,6 +6625,9 @@ p:has(.before-end-section-seo-dub) {
   padding: 40px 0;
 }
 @media (max-width: 768px) {
+  .challenge-card p {
+    font-size: 14px;
+  }
   .g-4 {
     gap: 2rem;
   }
@@ -6562,11 +6664,15 @@ p:has(.before-end-section-seo-dub) {
   }
   .phase2-text,
   .results-note {
-    font-size: 16px;
+    font-size: 14px;
   }
   .phase2-stat .stat-number,
   .stats .stat-number {
-    font-size: 30px;
+    font-size: 25px;
+  }
+  .perfume-dubai .challenge-card .youtube-approach,
+  .challenge-title {
+    font-size: 18px !important;
   }
   .airplane-img {
     margin-left: -5rem;
@@ -7194,7 +7300,7 @@ p:has(.before-end-section-seo-dub) {
   /* background-position: bottom; */
 }
 .perfume-dubai .challenge-card .youtube-approach {
-  font-size: 25px;
+  font-size: 20px;
   font-weight: 900;
   color: #00677e;
   margin-top: 10px;
@@ -7322,7 +7428,9 @@ p:has(.before-end-section-seo-dub) {
 }
 .mobile-banner,
 .edited-mobile-banner {
-  display: none !important;
+  /* 3melet comment la haydi by reem */
+  /* display: none !important; */
+  display: block;
 }
 .edited-red-back {
   background: url(https://petrikorsolutions.com/wp-content/uploads/2026/01/Vector-52.png);
@@ -7360,8 +7468,8 @@ p:has(.before-end-section-seo-dub) {
     height: auto !important;
     width: 100% !important;
     padding: 20px;
-    display: flex;
-    align-items: center;
+    /* display: flex;
+    align-items: center; */
     gap: 1rem;
   }
   .mobile-edits .image-border {
@@ -7371,8 +7479,12 @@ p:has(.before-end-section-seo-dub) {
     display: none;
   }
   .mobile-edits .stats .stat-number {
-    line-height: 40px;
+    line-height: 105%;
     width: 50%;
+  }
+  .base-card p,
+  .text-correct {
+    font-size: 14px;
   }
   .perfume-dubai .mobile-edits .edited-back {
     padding: 20px;
@@ -7408,7 +7520,16 @@ p:has(.before-end-section-seo-dub) {
     background-repeat: no-repeat;
   }
   .pf.edited-pf .stats .stat-number {
-    font-size: 30px;
+    font-size: 25px;
+  }
+  .card-li::before {
+    font-size: 25px !important;
+  }
+  .card-li {
+    font-size: 14px !important;
+  }
+  .youtube-approach {
+    font-size: 18px !important;
   }
   .pf.edited-pf .challenge-card p {
     font-size: 16px;
@@ -7528,3 +7649,229 @@ p:has(.before-end-section-seo-dub) {
     background-position: center;
   }
 }
+/* faq part */
+.faq {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Cloud-green-1-1.webp);
+  background-size: contain;
+  background-position: top;
+  background-repeat: no-repeat;
+  /* height: 70vh; */
+}
+.faq-card {
+  position: absolute;
+  width: 400px;
+  height: 361px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.faq-card.active {
+  bottom: 10%;
+  z-index: 6;
+  transform: rotate(0);
+}
+.faq-question {
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 3rem;
+  position: relative;
+  z-index: 1;
+  background-position: center;
+}
+.faq-answer {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Sticky-Note_10-2.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 3rem;
+  margin-top: -2rem;
+  font-size: 17px;
+  width: 90%;
+  position: relative;
+  margin-left: 1rem;
+}
+.card-1 {
+  bottom: -20%;
+  left: 0;
+  z-index: 1;
+}
+.card-1 .faq-question {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Group-126.webp);
+}
+.card-2 {
+  bottom: -30%;
+  left: 15%;
+  transform: rotate(-20deg);
+  z-index: 2;
+}
+.card-2 .faq-question {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Group-126-1.webp);
+}
+.card-3 {
+  bottom: -10%;
+  left: 30%;
+  transform: rotate(10deg);
+  z-index: 3;
+}
+.card-3 .faq-question {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Group-126-2.webp);
+}
+.card-4 {
+  bottom: -30%;
+  left: 50%;
+  transform: rotate(-20deg);
+  z-index: 4;
+}
+.card-4 .faq-question {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Group-126-3.webp);
+}
+.card-5 {
+  bottom: -20%;
+  right: 0;
+  z-index: 5;
+}
+.card-5 .faq-question {
+  background-image: url(https://petrikorsolutions.com/wp-content/uploads/2026/02/Group-126-4.webp);
+}
+
+/* FAQ Responsive Styles */
+/* @media (min-width: 992px) {
+  .faq-card {
+    width: 300px;
+    height: 320px;
+  }
+  .card-1 {
+    bottom: 5%;
+  }
+  .card-2 {
+    bottom: -5%;
+  }
+  .card-3 {
+    bottom: 10%;
+  }
+  .card-4 {
+    bottom: -5%;
+  }
+  .card-5 {
+    bottom: 5%;
+  }
+} */
+
+/* @media (max-width: 991px) {
+  .faq {
+    height: auto !important;
+    background-position: center;
+  }
+  .faq .container {
+    height: auto !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+  }
+  .faq-card {
+    position: relative !important;
+    width: calc(50% - 0.75rem) !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    margin-bottom: 0;
+  }
+  .faq-card:hover {
+    bottom: auto !important;
+    transform: none !important;
+  }
+} */
+
+@media (max-width: 768px) {
+  .faq-card {
+    position: relative !important;
+    width: 430px !important;
+    height: auto !important;
+    bottom: auto !important;
+    /* left: auto !important; */
+    right: auto !important;
+    /* transform: none !important; */
+    margin-bottom: 2rem;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+  .faq-question {
+    padding: 3.5rem;
+  }
+  .faq-answer {
+    padding: 4.5rem 2.5rem;
+    width: 95%;
+    margin-left: 0.5rem;
+  }
+  .faq {
+    height: auto !important;
+  }
+}
+
+@media (max-width: 479px) {
+  .faq-card {
+    position: relative !important;
+    width: 367px !important;
+    height: auto !important;
+    bottom: auto !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    margin-bottom: 2rem;
+  }
+  .faq-question {
+    padding: 2rem;
+    font-size: 14px;
+  }
+  .faq-answer {
+    padding: 3rem;
+    width: 95%;
+
+    font-size: 14px;
+  }
+}
+@media (min-width: 992px) {
+  .faq-card-height {
+    height: 500px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .faq-card-height {
+    height: auto !important;
+  }
+  .faq {
+    height: auto !important;
+  }
+  .faq .playbookSection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: relative !important;
+  }
+  .faq-card {
+    position: relative !important;
+    width: calc(50% - 0.75rem) !important;
+    /* height: auto !important; */
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .faq-card .faq-answer {
+    flex: 1;
+  }
+  .faq-question {
+    padding: 2rem 2rem;
+  }
+  .faq-answer {
+    padding: 2.5rem 1.5rem;
+    width: 95%;
+    margin-left: 0.5rem;
+    background-attachment: fixed;
+  }
+}
+

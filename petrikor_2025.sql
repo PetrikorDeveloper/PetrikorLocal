@@ -817,8 +817,8 @@ CREATE TABLE IF NOT EXISTS `tba_options` (
 --
 
 INSERT INTO `tba_options` (`option_id`, `option_name`, `option_value`, `autoload`) VALUES
-(1, 'siteurl', 'http://localhost/petrikor/', 'yes'),
-(2, 'home', 'http://localhost/petrikor/', 'yes'),
+(1, 'siteurl', 'http://localhost/petrikor/PetrikorLocal/', 'yes'),
+(2, 'home', 'http://localhost/petrikor/PetrikorLocal/', 'yes'),
 (3, 'blogname', 'Petrikor', 'yes'),
 (4, 'blogdescription', 'Petrikor | Creative Digital Marketing Agency', 'yes'),
 (5, 'users_can_register', '0', 'yes'),

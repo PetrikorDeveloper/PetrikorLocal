@@ -23,7 +23,7 @@
 
 // ** MySQL settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'petrikor_2025' );
+define( 'DB_NAME', 'petrikor_2026' );
 
 /** MySQL database username */
 define( 'DB_USER', 'root' );
@@ -40,7 +40,11 @@ define( 'DB_CHARSET', 'utf8' );
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
 
-define('BASE_URL', 'http://localhost/petrikor/');
+define('BASE_URL', 'http://localhost/petrikor/PetrikorLocal/');
+
+//Add by rim
+define('WP_HOME', 'http://localhost/petrikor/PetrikorLocal');
+define('WP_SITEURL', 'http://localhost/petrikor/PetrikorLocal');
 
 /**#@+
  * Authentication unique keys and salts.
@@ -84,7 +88,10 @@ $table_prefix = 'tba_';
  *
  * @link https://wordpress.org/support/article/debugging-in-wordpress/
  */
-define( 'WP_DEBUG', false );
+ define( 'WP_DEBUG', false );
+// define('WP_DEBUG', true);
+// define('WP_DEBUG_LOG', true);
+// define('WP_DEBUG_DISPLAY', true);
 
 /* Add any custom values between this line and the "stop editing" line. */
 
@@ -99,6 +106,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define('PLL_SYNC', false);
 set_time_limit(300);
+
 
 
 /** Sets up WordPress vars and included files. */
